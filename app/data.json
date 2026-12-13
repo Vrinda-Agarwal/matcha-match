@@ -1,0 +1,1386 @@
+{
+ "meta": {
+  "updated": "2026-11-29",
+  "city": "Bangalore",
+  "note": "Small hand-coded beta dataset. Each coded value is [value, evidence, source keys joined by +]. Quotes are excerpts as returned by a page-reading tool; verify against the source before publishing. Unknown = null."
+ },
+ "sources": {
+  "HER": {
+   "label": "Vrinda's screenshots of Reddit r/MatchaIndia and Google reviews/listing (2026-11-18); original URLs not captured",
+   "url": null
+  },
+  "LBB": {
+   "label": "LBB: Bangalore's Matcha Map",
+   "url": "https://lbb.in/bangalore/matcha-dessert-drinks"
+  },
+  "CT": {
+   "label": "Curly Tales: 5 best matcha places in Bengaluru",
+   "url": "https://curlytales.com/india/food/best-matcha-places-in-bengaluru-if-youre-obsessed-with-the-viral-brew/"
+  },
+  "ESQ": {
+   "label": "Esquire India: best matcha spots in India",
+   "url": "https://www.esquireindia.co.in/amp/story/food-and-drinks/where-to-drink/esquire-recommends-the-best-matcha-spots-in-india-right-now"
+  },
+  "HG": {
+   "label": "Homegrown: 6 Bengaluru cafes setting the bar in 2026",
+   "url": "https://homegrown.co.in/homegrown-explore/on-our-radar-6-bengaluru-cafs-that-are-setting-the-bar-in-2026"
+  },
+  "DIST": {
+   "label": "District: Turtle Matcha listing",
+   "url": "https://www.district.in/dining/bangalore/turtle-matcha-1-indiranagar-bangalore"
+  },
+  "SWG": {
+   "label": "Swiggy Dineout: Kame Matcha listing",
+   "url": "https://www.swiggy.com/restaurants/bangalore/vasanth-nagar/kame-matcha-1461099/dineout"
+  },
+  "TRIB": {
+   "label": "Tribune India: Got Tea expands to Bangalore",
+   "url": "https://www.tribuneindia.com/news/business/got-tea-expands-to-bangalore-bringing-modern-asian-tea-culture-to-hrbr-layout"
+  },
+  "PL": {
+   "label": "PlateLicker: ARAKU Coffee Indiranagar",
+   "url": "https://platelicker.talvinder.com/restaurants/araku-coffee-indiranagar"
+  },
+  "CHAW": {
+   "label": "Cha Wellness blog: best matcha cafes in Bangalore (brand blog, promotional)",
+   "url": "https://www.chawellness.in/blogs/guide/best-matcha-cafes-bangalore"
+  },
+  "NOD": {
+   "label": "The Nod: new restaurants and bars in Bengaluru, June 2026",
+   "url": "https://thenodmag.com/content/new-restaurants-bars-food-menus-bengaluru-june-2026"
+  },
+  "KATHE": {
+   "label": "Kathe Coffee: official site (menu, outlets)",
+   "url": "https://kathecoffeeblr.in/"
+  },
+  "SWGCY": {
+   "label": "Swiggy Dineout: ChayaChyll, Whitefield listing",
+   "url": "https://www.swiggy.com/restaurants/bangalore/whitefield/chayachyll-1325032/dineout"
+  },
+  "DISTB": {
+   "label": "District: Cozy Matcha Cafes in Bangalore",
+   "url": "https://www.district.in/blog/matcha-cafes-bangalore"
+  },
+  "RI": {
+   "label": "Restaurant India: House of Awaki opens Japanese tea house in Bengaluru",
+   "url": "https://www.restaurantindia.in/news/house-of-awaki-opens-japanese-tea-house-in-bengaluru.n16716"
+  },
+  "PLI": {
+   "label": "PlateLicker: matcha in Indiranagar (dish page)",
+   "url": "https://platelicker.talvinder.com/dishes/indiranagar/matcha"
+  },
+  "PLH": {
+   "label": "PlateLicker: matcha in HSR (dish page)",
+   "url": "https://platelicker.talvinder.com/dishes/hsr/matcha"
+  },
+  "EZ": {
+   "label": "EazyDiner: Pixi, Ashok Nagar listing",
+   "url": "https://www.eazydiner.com/bengaluru/pixi-ashok-nagar-bengaluru-714523"
+  },
+  "LBBFP": {
+   "label": "LBB: Fresh Pressery Cafe, Koramangala listing",
+   "url": "https://lbb.in/places/Fresh-Pressery-Cafe-koramangala-c1e2d7"
+  }
+ },
+ "places": [
+  {
+   "id": "midori",
+   "name": "Midori Matcha Bar",
+   "area": "Indiranagar 1st Stage (NGEF Lane)",
+   "reviews": "user reviews (Reddit + Google, via her screenshots)",
+   "src": [
+    "HER"
+   ],
+   "rating": {
+    "value": 4.8,
+    "count": 155,
+    "platform": "Google",
+    "date": "2026-11-18",
+    "src": "HER"
+   },
+   "caveat": "Owner replies to every Google review and disputes a 1-star; some praise may be promotional. One 1-star says no seating.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "ceremonial single-cultivar matcha from Japan (listing note); staff: 'single cultivar'",
+     "HER"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 11 named items dessert-style (matcha ice cream); a reviewer says hojicha and ice cream 'very sweet'",
+     "HER"
+    ],
+    "bitterness": [
+     "none",
+     "'NO bitterness' (r/MatchaIndia, strawberry matcha latte)",
+     "HER"
+    ],
+    "flavour_style": [
+     "fruit-forward",
+     "menu: grape, jamun, fig, dragon fruit, kokum, pomegranate, strawberry (8 fruit of 11 items)",
+     "HER"
+    ],
+    "price_band": [
+     2,
+     "Rs200-400 pp from Google listing; midpoint 300",
+     "HER"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'tiny but cute'; 'very cozy' (counter-evidence: one 1-star 'no seating')",
+     "HER"
+    ],
+    "aesthetics": [
+     [
+      "photogenic",
+      "quiet-calm",
+      "lively-quirky"
+     ],
+     "'cute place, good for journaling'; 'Guitar played along with digital music, quirky'",
+     "HER"
+    ],
+    "area": [
+     "Indiranagar",
+     "Indiranagar 1st Stage per Google listing",
+     "HER"
+    ]
+   }
+  },
+  {
+   "id": "turtle",
+   "name": "Turtle Matcha",
+   "area": "Indiranagar (13th Cross)",
+   "reviews": "user reviews (District, 6 shown; Reddit via her screenshots)",
+   "src": [
+    "DIST",
+    "LBB",
+    "HG",
+    "HER"
+   ],
+   "rating": {
+    "value": 4.3,
+    "count": 12,
+    "platform": "District",
+    "date": "2026-11-29",
+    "src": "DIST",
+    "note": "District says it uses a proprietary algorithm, not a plain average; a search snippet showed 5 ratings, the page showed 12."
+   },
+   "caveat": "Only 12 ratings. Opened Dec 2025 inside a Japanese restaurant (per one guide); location may change.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "claims organic ceremonial matcha from Shizuoka (her notes); 'they state matcha grams per drink' (Reddit)",
+     "HER"
+    ],
+    "sweetness": [
+     "high",
+     "menu-inferred: 5 of 7 named drinks dessert-style (Hazelnut, Salted Maple, White Chocolate, Caramel, Hazelnut Hojicha); counter-note: Reddit says 'matcha flavour came through'",
+     "LBB+DIST+HER"
+    ],
+    "bitterness": [
+     "slight",
+     "'pleasant slight bitterness' (r/MatchaIndia)",
+     "HER"
+    ],
+    "flavour_style": [
+     "dessert",
+     "5 dessert-style, 1 fruit (Strawberry), 1 classic (Classic Whisk)",
+     "LBB+DIST"
+    ],
+    "price_band": [
+     3,
+     "LBB Rs750 and District Rs900 for two; mean 825 -> ~Rs412 pp",
+     "LBB+DIST"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'the ambience is lovely and cosy' (District review)",
+     "DIST"
+    ],
+    "aesthetics": [
+     [
+      "photogenic",
+      "quiet-calm",
+      "lively-quirky"
+     ],
+     "'cute, pebbled outdoor space' (LBB); snug/private, escape noise (District reviews); matcha sip-and-paint workshop (LBB)",
+     "LBB+DIST"
+    ],
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "LBB+DIST"
+    ]
+   }
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura Matcha Bar",
+   "area": "Victoria Layout (2nd outlet JP Nagar)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB",
+    "CT",
+    "ESQ"
+   ],
+   "rating": null,
+   "caveat": "Guides disagree on area (Esquire: Indiranagar; LBB/Curly Tales: Victoria Layout) and price (Rs400 vs Rs600 for two).",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "'Serving ceremonial-grade matcha' (LBB); 'OG matcha-only cafe' (Esquire)",
+     "LBB+ESQ"
+    ],
+    "sweetness": [
+     "low",
+     "menu-inferred: 0 of 6 named drinks dessert-style (OG, Strawberry, Lavender, Hojicha, Dirty Matcha, Blueberry)",
+     "LBB+CT+ESQ"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "mixed",
+     "classic 3 (OG, Hojicha, Dirty) vs fruit/floral 3 (Strawberry, Lavender, Blueberry): tie",
+     "LBB+CT+ESQ"
+    ],
+    "price_band": [
+     2,
+     "LBB Rs600, Curly Tales Rs400 for two; mean 500 -> Rs250 pp",
+     "LBB+CT"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'The city's first micro matcha bar'; 'the cutest space'",
+     "CT"
+    ],
+    "aesthetics": [
+     [
+      "photogenic",
+      "lively-quirky"
+     ],
+     "'the cutest space' (CT); pet-friendly, flea markets, 'cult following', merch (ESQ, LBB)",
+     "CT+ESQ+LBB"
+    ],
+    "area": [
+     "Central",
+     "Victoria Layout (LBB, Curly Tales)",
+     "LBB+CT"
+    ]
+   }
+  },
+  {
+   "id": "ela",
+   "name": "Ela Matcha",
+   "area": "Indiranagar (above Freedom Tree)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB",
+    "HG"
+   ],
+   "rating": null,
+   "caveat": "Editorial text only.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "'high-quality ceremonial matcha' (Homegrown); 'South Asian Matcha Bar' (LBB)",
+     "HG+LBB"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 3 named drinks dessert-style (Kerala Vanilla)",
+     "LBB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "fruit-forward",
+     "Banana, Blue Pea (fruit/floral) vs Kerala Vanilla (dessert); spice/chai/kaapi variants not classed",
+     "LBB"
+    ],
+    "price_band": [
+     3,
+     "LBB Rs700 for two -> Rs350 pp",
+     "LBB"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'Cosy, with many corners'",
+     "LBB"
+    ],
+    "aesthetics": [
+     [
+      "quiet-calm",
+      "lively-quirky"
+     ],
+     "'quiet, bright, and unhurried' (Homegrown); 'offbeat branding'; can be crowded on weekends (LBB)",
+     "HG+LBB"
+    ],
+    "area": [
+     "Indiranagar",
+     "above Freedom Tree, Indiranagar",
+     "LBB"
+    ]
+   }
+  },
+  {
+   "id": "kame",
+   "name": "Kame Matcha",
+   "area": "Vasanth Nagar (Cunningham Rd)",
+   "reviews": "listing copy only (reads promotional); no user review text found",
+   "src": [
+    "SWG"
+   ],
+   "rating": {
+    "value": 4.8,
+    "count": 56,
+    "platform": "Swiggy",
+    "date": "2026-11-29",
+    "src": "SWG",
+    "note": "Earlier note said 4.9 from 47; page now shows 4.8 from 56."
+   },
+   "caveat": "Swiggy header says Rs1200 for two, FAQ says Rs800: price band is uncertain. Description is promotional copy.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "'Ceremonial Matcha Latte'; 'Japanese-inspired matcha cafe'",
+     "SWG"
+    ],
+    "sweetness": [
+     "low",
+     "menu-inferred: 0 of 2 named drinks dessert-style (Ceremonial Latte, Hojicha Latte)",
+     "SWG"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "Ceremonial Matcha Latte, Hojicha Latte",
+     "SWG"
+    ],
+    "price_band": [
+     4,
+     "Rs1200 and Rs800 for two (same page); mean 1000 -> Rs500 pp",
+     "SWG"
+    ],
+    "seating_ambience": null,
+    "aesthetics": [
+     [
+      "quiet-calm"
+     ],
+     "'calm and considered, with clean Japanese aesthetic sensibilities'",
+     "SWG"
+    ],
+    "area": [
+     "Central",
+     "Vasanth Nagar",
+     "SWG"
+    ]
+   }
+  },
+  {
+   "id": "gottea",
+   "name": "Got Tea",
+   "area": "HRBR Layout, Kalyan Nagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB",
+    "CT",
+    "TRIB"
+   ],
+   "rating": {
+    "value": 4.6,
+    "count": null,
+    "platform": "Google (as quoted by LBB)",
+    "date": "2026-11-29",
+    "src": "LBB",
+    "note": "Count and original date not given by the source; date is when read."
+   },
+   "caveat": "Tea chain (bubble tea too); first Bangalore outlet. Rating count unknown.",
+   "features": {
+    "matcha_quality_perception": [
+     "mixed",
+     "'Sourced directly from Shizuoka, Japan' but no ceremonial claim; menu also bubble tea, K-toasts",
+     "TRIB"
+    ],
+    "sweetness": [
+     "high",
+     "menu-inferred: 3 of 5 named drinks dessert-style (Matchamisu, Chocolate Matcha, Vanilla Bean Matcha)",
+     "LBB+CT+TRIB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "dessert",
+     "3 dessert, 1 fruit (Lemonade), 1 classic (Green Matcha)",
+     "LBB+CT+TRIB"
+    ],
+    "price_band": [
+     2,
+     "LBB and Curly Tales Rs600 for two -> Rs300 pp",
+     "LBB+CT"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'cute nook for all things matcha' (CT); 'cozy, modern ambiance' (Tribune)",
+     "CT+TRIB"
+    ],
+    "aesthetics": [
+     [
+      "photogenic",
+      "quiet-calm",
+      "lively-quirky"
+     ],
+     "'cute nook'; 'work sessions, or simply unwinding'; regular matcha workshops",
+     "CT+TRIB+LBB"
+    ],
+    "area": [
+     "North-East",
+     "HRBR Layout, Kalyan Nagar",
+     "TRIB"
+    ]
+   }
+  },
+  {
+   "id": "mai",
+   "name": "Mai Matcha Haus",
+   "area": "Koramangala",
+   "reviews": "editorial only (one guide); no user review text found",
+   "src": [
+    "LBB"
+   ],
+   "rating": null,
+   "caveat": "Single editorial source.",
+   "features": {
+    "matcha_quality_perception": [
+     "mixed",
+     "matcha-led cafe but no ceremonial/origin claim in the source read",
+     "LBB"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 2 of 4 named items dessert-style (Banana Bread, Biscoff)",
+     "LBB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "dessert",
+     "Banana Bread, Biscoff (dessert) vs Su Matcha (classic), Coconut (fruit)",
+     "LBB"
+    ],
+    "price_band": [
+     3,
+     "LBB Rs800 for two -> Rs400 pp",
+     "LBB"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'small and cute'",
+     "LBB"
+    ],
+    "aesthetics": [
+     [
+      "photogenic"
+     ],
+     "'small and cute'",
+     "LBB"
+    ],
+    "area": [
+     "Koramangala",
+     "Koramangala",
+     "LBB"
+    ]
+   }
+  },
+  {
+   "id": "purpose",
+   "name": "Purpose Matcha + Coffee House",
+   "area": "Ashok Nagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB"
+   ],
+   "rating": null,
+   "caveat": "Single editorial source.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "'Their drinking matcha is ceremonial-grade'; matcha-led venue name",
+     "LBB"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 3 named drinks dessert-style (Lavender-Chocolate)",
+     "LBB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "mixed",
+     "Lavender-Chocolate (dessert), Yuzu Lemonade (fruit), Matcha Latte (classic): tie",
+     "LBB"
+    ],
+    "price_band": [
+     3,
+     "LBB Rs750 for two -> Rs375 pp",
+     "LBB"
+    ],
+    "seating_ambience": null,
+    "aesthetics": [
+     [
+      "quiet-calm"
+     ],
+     "'sunlit cafe' suited to working",
+     "LBB"
+    ],
+    "area": [
+     "Central",
+     "Ashok Nagar",
+     "LBB"
+    ]
+   }
+  },
+  {
+   "id": "teka",
+   "name": "TEKA",
+   "area": "Indiranagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB"
+   ],
+   "rating": null,
+   "caveat": "Single editorial source; no listing found elsewhere.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "'Sourced from Uji'; dedicated matcha counter and tea-ceremony room",
+     "LBB"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 3 named drinks dessert-style (Adzuki Matcha Latte)",
+     "LBB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "Matcha Latte, Hojicha (classic) vs Adzuki (dessert), Yuzu (fruit)",
+     "LBB"
+    ],
+    "price_band": [
+     3,
+     "LBB Rs750 for two -> Rs375 pp",
+     "LBB"
+    ],
+    "seating_ambience": [
+     "spacious",
+     "'a tatami-style room ... plus a larger space with a matcha counter'",
+     "LBB"
+    ],
+    "aesthetics": [
+     [
+      "quiet-calm",
+      "lively-quirky"
+     ],
+     "tatami-style room for tea ceremonies; monthly workshops",
+     "LBB"
+    ],
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "LBB"
+    ]
+   }
+  },
+  {
+   "id": "latcha",
+   "name": "Latcha",
+   "area": "JP Nagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB"
+   ],
+   "rating": null,
+   "caveat": "Single editorial source.",
+   "features": {
+    "matcha_quality_perception": [
+     "mixed",
+     "no ceremonial/origin claim in the source read",
+     "LBB"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 2 of 5 named items dessert-style (Ube, Honey)",
+     "LBB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "mixed",
+     "fruit 2 (Raspberry, Toasted Coconut) vs dessert 2 (Ube, Honey): tie",
+     "LBB"
+    ],
+    "price_band": [
+     3,
+     "LBB Rs750 for two -> Rs375 pp",
+     "LBB"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'A small space with soft pink interiors'",
+     "LBB"
+    ],
+    "aesthetics": [
+     [
+      "photogenic"
+     ],
+     "'soft pink interiors'",
+     "LBB"
+    ],
+    "area": [
+     "South",
+     "JP Nagar",
+     "LBB"
+    ]
+   }
+  },
+  {
+   "id": "kaori",
+   "name": "Kaori by Chiran",
+   "area": "Indiranagar (inside Izanagi restaurant)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "LBB"
+   ],
+   "rating": null,
+   "caveat": "Counter inside a Japanese restaurant; single editorial source.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "'hot and iced ceremonial-grade matcha'; sourced from Chiran, Kagoshima",
+     "LBB"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 3 named drinks dessert-style (Matcha Float)",
+     "LBB"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "Matcha Latte, Hojicha (classic) vs Matcha Float (dessert)",
+     "LBB"
+    ],
+    "price_band": [
+     2,
+     "LBB Rs650 for two -> Rs325 pp",
+     "LBB"
+    ],
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "LBB"
+    ]
+   }
+  },
+  {
+   "id": "kind",
+   "name": "The Kind Roastery & Brew Room",
+   "area": "Multiple outlets (sources disagree on area)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "CT",
+    "ESQ"
+   ],
+   "rating": null,
+   "caveat": "Coffee-first; area uncertain so area match is treated as unknown.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "'primarily coffee-focused'",
+     "ESQ"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 2 of 4 named drinks dessert-style (White Chocolate Latte, Salted Caramel Shake)",
+     "CT+ESQ"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "dessert",
+     "2 dessert vs Iced Matcha Latte (classic), Melonade (fruit)",
+     "CT+ESQ"
+    ],
+    "price_band": [
+     4,
+     "Curly Tales Rs1500 for two -> Rs750 pp",
+     "CT"
+    ],
+    "seating_ambience": [
+     "cozy-small",
+     "'amidst the cosy planters'",
+     "CT"
+    ],
+    "aesthetics": [
+     [
+      "quiet-calm"
+     ],
+     "suits reading or laptop work",
+     "CT"
+    ],
+    "area": null
+   }
+  },
+  {
+   "id": "caffeinebaar",
+   "name": "The Caffeine Baar",
+   "area": "Koramangala",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "ESQ"
+   ],
+   "rating": null,
+   "caveat": "Coffee-first; very little data.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "'Known mainly for its coffee'",
+     "ESQ"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 2 named drinks dessert-style (Brown Sugar Espresso Matcha)",
+     "ESQ"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "mixed",
+     "Iced Matcha Latte (classic) vs Brown Sugar Espresso Matcha (dessert): tie",
+     "ESQ"
+    ],
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Koramangala",
+     "Koramangala",
+     "ESQ"
+    ]
+   }
+  },
+  {
+   "id": "bastian",
+   "name": "Bastian Garden City",
+   "area": "St Marks Road, Ashok Nagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "CT"
+   ],
+   "rating": null,
+   "caveat": "Restaurant/brunch venue, high price; single editorial source.",
+   "features": {
+    "matcha_quality_perception": [
+     "mixed",
+     "'front and centre of the menu' but brunch restaurant; no origin claim",
+     "CT"
+    ],
+    "sweetness": [
+     "low",
+     "menu-inferred: 0 of 2 named drinks dessert-style (Rose, Cherry)",
+     "CT"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "fruit-forward",
+     "Rose Matcha Latte, Cherry Matcha Latte",
+     "CT"
+    ],
+    "price_band": [
+     4,
+     "Curly Tales Rs4000 for two -> Rs2000 pp",
+     "CT"
+    ],
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Central",
+     "St Marks Road, Ashok Nagar",
+     "CT"
+    ]
+   }
+  },
+  {
+   "id": "araku",
+   "name": "ARAKU Coffee",
+   "area": "Indiranagar (HAL 2nd Stage)",
+   "reviews": "listing rating only; no review text read",
+   "src": [
+    "PL"
+   ],
+   "rating": {
+    "value": 4.1,
+    "count": 2669,
+    "platform": "as listed by PlateLicker",
+    "date": "2026-11-29",
+    "src": "PL",
+    "note": "Rating reflects the whole cafe, not matcha."
+   },
+   "caveat": "Coffee brand; rating mostly reflects coffee.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "coffee brand; iced matcha latte is one item",
+     "PL"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "Iced Matcha Latte",
+     "PL"
+    ],
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "PL"
+    ]
+   }
+  },
+  {
+   "id": "vanamo",
+   "name": "Vanamo",
+   "area": "Indiranagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "CHAW",
+    "HG"
+   ],
+   "rating": null,
+   "caveat": "Source for sourcing claim is a matcha-brand blog (promotional). Restaurant-cafe; matcha is one item.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "fine-dining/cafe venue; one 'iced matcha latte' on the list (CHAW); matcha is not the focus",
+     "CHAW"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "only item named: iced matcha latte (plain)",
+     "CHAW"
+    ],
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": [
+     [
+      "photogenic"
+     ],
+     "'a genuinely pretty space'; 'beautifully presented' (CHAW)",
+     "CHAW"
+    ],
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "CHAW"
+    ]
+   }
+  },
+  {
+   "id": "zed",
+   "name": "Zed The Baker (ITC Gardenia)",
+   "area": "Ashok Nagar (ITC Gardenia)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "CHAW"
+   ],
+   "rating": null,
+   "caveat": "Single promotional source (matcha-brand blog); the blog gives no street address, area taken from its ITC Ashok Nagar link. Bakery first.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "bakery; 'indulgent bakes and wholesome matcha share the same table' (CHAW)",
+     "CHAW"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "only item named: matcha latte, 'smooth and gently sweet'",
+     "CHAW"
+    ],
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Central",
+     "Ashok Nagar",
+     "CHAW"
+    ]
+   }
+  },
+  {
+   "id": "grumpygirl",
+   "name": "Grumpy Girl Coffee",
+   "area": "Indiranagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "HG"
+   ],
+   "rating": null,
+   "caveat": "Coffee shop; only one matcha drink (a summer special) is named.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "known for creative coffee drinks; Mango Matcha is a summer special (HG)",
+     "HG"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": [
+     "fruit-forward",
+     "only item named: Mango Matcha",
+     "HG"
+    ],
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": [
+     [
+      "lively-quirky"
+     ],
+     "'playful, offbeat personality' in branding and space (HG)",
+     "HG"
+    ],
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "HG"
+    ]
+   }
+  },
+  {
+   "id": "kathe",
+   "name": "Kathe Coffee",
+   "area": "HSR Layout and Basavanagudi (2 outlets)",
+   "reviews": "listing/menu copy only; no user review text read",
+   "src": [
+    "KATHE"
+   ],
+   "rating": null,
+   "caveat": "Two outlets in different areas, so area match is unknown. Coffee cafe; matcha is 3 menu items.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "coffee cafe; 3 matcha drinks on a longer menu (official site)",
+     "KATHE"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 3 named drinks dessert-style (Coconut Matcha Cloud, whipped coconut cream)",
+     "KATHE"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "mixed",
+     "1 classic (Classic Iced Matcha Latte Rs259), 1 fruit (Strawberry Rs289), 1 dessert-style (Coconut Matcha Cloud Rs309)",
+     "KATHE"
+    ],
+    "price_band": null,
+    "seating_ambience": [
+     "cozy-small",
+     "tagline mentions 'small rooms with good light'",
+     "KATHE"
+    ],
+    "aesthetics": [
+     [
+      "quiet-calm"
+     ],
+     "'a space between home and office'; for working, reading, relaxing",
+     "KATHE"
+    ],
+    "area": null
+   }
+  },
+  {
+   "id": "chayachyll",
+   "name": "ChayaChyll",
+   "area": "Whitefield (Garden of Eden)",
+   "reviews": "user reviews (Swiggy Dineout, 3 quotes; matcha praised in 1)",
+   "src": [
+    "SWGCY"
+   ],
+   "rating": {
+    "value": 4.7,
+    "count": 321,
+    "platform": "Swiggy Dineout",
+    "date": "2026-11-29",
+    "src": "SWGCY",
+    "note": "Stated on the listing page; not comparable with other platforms."
+   },
+   "caveat": "Cafe with a full food menu; matcha is a few items. Listing shows Rs600 and Rs800 for two (averaged).",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "coffee and dessert cafe; reviewers mention coffee and food first",
+     "SWGCY"
+    ],
+    "sweetness": [
+     "low",
+     "menu-inferred: 0 of 3 named drinks dessert-style (Coconut Cloud Matcha, Strawberry Matcha Latte, Mango Matcha)",
+     "SWGCY"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "fruit-forward",
+     "3 of 3 named drinks are fruit/coconut",
+     "SWGCY"
+    ],
+    "price_band": [
+     3,
+     "Rs600 (listing) and Rs800 (FAQ) for two; mean 700 -> Rs350 pp",
+     "SWGCY"
+    ],
+    "seating_ambience": [
+     "spacious",
+     "'spacious, relaxing cafe' (reviewers)",
+     "SWGCY"
+    ],
+    "aesthetics": [
+     [
+      "quiet-calm"
+     ],
+     "'green, quiet part' of the complex; relaxing, soft music",
+     "SWGCY"
+    ],
+    "area": [
+     "East",
+     "Whitefield",
+     "SWGCY"
+    ]
+   }
+  },
+  {
+   "id": "beku",
+   "name": "Beku (cafe, bakery, bookstore)",
+   "area": "JP Nagar",
+   "reviews": "listing copy only; no user review text read",
+   "src": [
+    "DISTB"
+   ],
+   "rating": null,
+   "caveat": "Bookstore-cafe; iced matcha latte is the only matcha item named.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "cafe/bakery/bookstore; one iced matcha latte flagged as a must-try",
+     "DISTB"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "only item named: iced matcha latte",
+     "DISTB"
+    ],
+    "price_band": [
+     4,
+     "District: Rs1700 for two -> Rs850 pp",
+     "DISTB"
+    ],
+    "seating_ambience": [
+     "spacious",
+     "'spacious indoor and breezy outdoor seating'",
+     "DISTB"
+    ],
+    "aesthetics": [
+     [
+      "quiet-calm"
+     ],
+     "'calm & green'; books",
+     "DISTB"
+    ],
+    "area": [
+     "South",
+     "JP Nagar",
+     "DISTB"
+    ]
+   }
+  },
+  {
+   "id": "awaki",
+   "name": "House of Awaki",
+   "area": "Kalyan Nagar",
+   "reviews": "editorial/press release only; no user review text read",
+   "src": [
+    "RI"
+   ],
+   "rating": null,
+   "caveat": "Opened July 2026, so there is little track record. No prices published in the source; price band unknown.",
+   "features": {
+    "matcha_quality_perception": [
+     "specialist",
+     "tea-house concept; six ceremonial cultivars named with origins (Mie, Uji, Yame, Kagoshima) (RI)",
+     "RI"
+    ],
+    "sweetness": [
+     "high",
+     "menu-inferred: 3 of 3 named drinks dessert-style (Miso Cookie Caramel Matcha, Coco Matcha Honey Lemon, Coco Matcha Float)",
+     "RI"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "dessert",
+     "3 named matcha drinks, all dessert-token",
+     "RI"
+    ],
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "North-East",
+     "Kalyan Nagar",
+     "RI"
+    ]
+   }
+  },
+  {
+   "id": "lavonne",
+   "name": "Lavonne Cafe (Domlur)",
+   "area": "Domlur (Defence Colony, 2nd Stage)",
+   "reviews": "user review (1 Google quote via PlateLicker)",
+   "src": [
+    "PLI"
+   ],
+   "rating": {
+    "value": 4.3,
+    "count": 263,
+    "platform": "Google (shown on PlateLicker)",
+    "date": "2026-11-29",
+    "src": "PLI",
+    "note": "Cafe rating, not matcha-specific; read second-hand."
+   },
+   "caveat": "Pastry cafe; one matcha review only. Rating is for the whole cafe.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "pastry/baking cafe; matcha one item",
+     "PLI"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": null,
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Central",
+     "Domlur",
+     "PLI"
+    ]
+   }
+  },
+  {
+   "id": "aek",
+   "name": "AEK Coffee (HSR)",
+   "area": "HSR Layout (Sector 4)",
+   "reviews": "user review (1 quote via PlateLicker, lukewarm)",
+   "src": [
+    "PLH"
+   ],
+   "rating": {
+    "value": 4.8,
+    "count": null,
+    "platform": "Google (shown on PlateLicker)",
+    "date": "2026-11-29",
+    "src": "PLH",
+    "note": "Cafe rating, count not shown; not matcha-specific."
+   },
+   "caveat": "Only review quote found says 'matcha was ok ok, i have tasted better'; the page also says people name matcha as a reason to go.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "coffee cafe; matcha one item",
+     "PLH"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": null,
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "South-East",
+     "HSR Layout",
+     "PLH"
+    ]
+   }
+  },
+  {
+   "id": "pixi",
+   "name": "PIXI (Church Street)",
+   "area": "Church Street, Ashok Nagar",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "NOD",
+    "EZ"
+   ],
+   "rating": null,
+   "caveat": "Restaurant, bar and taproom opened 2026; one matcha item (cold foam iced latte). Cost for two differs between listings (Rs1600 vs Rs2000).",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "restaurant/bar; matcha cold foam iced latte is one drink (NOD)",
+     "NOD"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": [
+     "classic",
+     "only item named: matcha cold foam iced latte",
+     "NOD"
+    ],
+    "price_band": [
+     4,
+     "EazyDiner Rs1600 and District Rs2000 for two; mean 1800 -> Rs900 pp",
+     "EZ"
+    ],
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": [
+     "Central",
+     "Church Street / Ashok Nagar",
+     "NOD+EZ"
+    ]
+   }
+  },
+  {
+   "id": "dualroom",
+   "name": "The Dual Room",
+   "area": "Indiranagar (Thippasandra)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "NOD"
+   ],
+   "rating": null,
+   "caveat": "Day-to-night restaurant; only 'Fruit Loop Matcha' is named.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "restaurant; one 'unconventional' matcha drink among cocktails/coffee",
+     "NOD"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": null,
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": [
+     [
+      "lively-quirky"
+     ],
+     "'unconventional drinks like the Fruit Loop Matcha'",
+     "NOD"
+    ],
+    "area": [
+     "Indiranagar",
+     "Indiranagar",
+     "NOD"
+    ]
+   }
+  },
+  {
+   "id": "social",
+   "name": "SOCIAL",
+   "area": "Multiple outlets (area unknown)",
+   "reviews": "editorial only; no user review text found",
+   "src": [
+    "CT"
+   ],
+   "rating": null,
+   "caveat": "Restaurant-bar chain; area unknown so area match is neutral.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "chain restaurant-bar; two matcha lattes on a menu section",
+     "CT"
+    ],
+    "sweetness": [
+     "med",
+     "menu-inferred: 1 of 2 named drinks dessert-style (White Chocolate Matcha Vanilla Latte)",
+     "CT"
+    ],
+    "bitterness": null,
+    "flavour_style": [
+     "mixed",
+     "1 fruit/coconut (Coconut Water Matcha Latte), 1 dessert (White Chocolate Matcha Vanilla Latte)",
+     "CT"
+    ],
+    "price_band": [
+     4,
+     "Curly Tales Rs2000 for two -> Rs1000 pp",
+     "CT"
+    ],
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": null
+   }
+  },
+  {
+   "id": "freshpressery",
+   "name": "Fresh Pressery",
+   "area": "Koramangala 5th Block (one snippet says Domlur)",
+   "reviews": "editorial/listing copy only; no user review text read",
+   "src": [
+    "LBBFP"
+   ],
+   "rating": null,
+   "caveat": "Area conflicts between pages, so area match is unknown. Matcha claim comes from a guide snippet ('renowned for matcha creations'); the listing page itself showed no menu.",
+   "features": {
+    "matcha_quality_perception": [
+     "mixed",
+     "'health conscious cafe ... especially renowned for their matcha creations' (guide snippet); no origin claim",
+     "LBBFP"
+    ],
+    "sweetness": null,
+    "bitterness": null,
+    "flavour_style": null,
+    "price_band": null,
+    "seating_ambience": null,
+    "aesthetics": null,
+    "area": null
+   }
+  }
+ ],
+ "labelled_only": [
+  {
+   "id": "thirdwave",
+   "name": "Third Wave Coffee (matcha)",
+   "her_rating": "hated",
+   "src_note": "Her own note: chain; matcha is a side item.",
+   "features": {
+    "matcha_quality_perception": [
+     "side",
+     "her note: 'matcha is a side item'",
+     "HER"
+    ]
+   }
+  },
+  {
+   "id": "dmy",
+   "name": "Day Month Year (ube matcha)",
+   "her_rating": "disliked",
+   "src_note": "Her own note: ube matcha; area not confirmed.",
+   "features": {
+    "flavour_style": [
+     "dessert",
+     "her note: ube matcha (ube = dessert-style per codebook)",
+     "HER"
+    ]
+   }
+  }
+ ],
+ "her_labels": {
+  "midori": "loved",
+  "turtle": "loved",
+  "thirdwave": "hated",
+  "dmy": "disliked"
+ }
+}

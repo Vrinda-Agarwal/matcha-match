@@ -1,0 +1,28 @@
+{
+ "note": "Pooled prior fitted offline from ratings.csv by eval/ml_eval.js (beta). Dims are quality,sweetness,price,dessert,fruit,classic,indiranagar,cozy",
+ "dims": [
+  "quality",
+  "sweetness",
+  "price",
+  "dessert",
+  "fruit",
+  "classic",
+  "indiranagar",
+  "cozy"
+ ],
+ "mu": 3.8261,
+ "w0": [
+  0.4885,
+  -0.6479,
+  -0.2178,
+  -0.1353,
+  0.452,
+  0.2486,
+  0.1285,
+  0.1019
+ ],
+ "lamW": 4,
+ "lamB": 2,
+ "nUsers": 73,
+ "nRatings": 115
+}

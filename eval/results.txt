@@ -1,0 +1,45 @@
+=== (a) Public average rating vs personalised rank (SYNTHETIC profiles) ===
+Dataset: 28 rankable places; only 8 have any recorded public rating.
+Rating baseline (ties broken by count): Midori Matcha Bar 4.8 > Kame Matcha 4.8 > AEK Coffee (HSR) 4.8 > ChayaChyll 4.7 > Got Tea 4.6 > Lavonne Cafe (Domlur) 4.3 > Turtle Matcha 4.3 > ARAKU Coffee 4.1
+(ratings come from different platforms with counts 12-2669: not strictly comparable)
+
+S1 sweet-tooth dessert lover (cozy, photogenic, mid price)
+  rated-subset Kendall tau-b (rating vs personal score): -0.118
+  top-3 within the 8 rated places: turtle, gottea, midori  -> 2/3 differ from rating top-3 (midori, kame, aek)
+  top-3 over all 28 places: Turtle Matcha (0.96); Got Tea (0.94); Mai Matcha Haus (0.81)
+  1/3 of these have no public rating, so a rating-sorted list could never show them
+
+S2 matcha purist (specialist, low sweetness, classic, splurge)
+  rated-subset Kendall tau-b (rating vs personal score): 0.045
+  top-3 within the 8 rated places: kame, araku, midori  -> 1/3 differ from rating top-3 (midori, kame, aek)
+  top-3 over all 28 places: Kame Matcha (0.93); Kaori by Chiran (0.86); TEKA (0.86)
+  2/3 of these have no public rating, so a rating-sorted list could never show them
+
+S3 budget student in Koramangala (cheap, grab-and-go)
+  rated-subset Kendall tau-b (rating vs personal score): 0.000
+  top-3 within the 8 rated places: midori, gottea, aek  -> 1/3 differ from rating top-3 (midori, kame, aek)
+  top-3 over all 28 places: The Caffeine Baar (0.75); Mai Matcha Haus (0.72); Kaori by Chiran (0.58)
+  3/3 of these have no public rating, so a rating-sorted list could never show them
+
+S4 fruit-forward photogenic hunter (cozy, Indiranagar)
+  rated-subset Kendall tau-b (rating vs personal score): -0.122
+  top-3 within the 8 rated places: midori, turtle, gottea  -> 2/3 differ from rating top-3 (midori, kame, aek)
+  top-3 over all 28 places: Midori Matcha Bar (1.00); Ela Matcha (0.71); Latcha (0.71)
+  2/3 of these have no public rating, so a rating-sorted list could never show them
+
+S5 remote worker wanting a quiet central spot (spacious)
+  rated-subset Kendall tau-b (rating vs personal score): 0.267
+  top-3 within the 8 rated places: kame, chayachyll, lavonne  -> 2/3 differ from rating top-3 (midori, kame, aek)
+  top-3 over all 28 places: Kame Matcha (0.93); Purpose Matcha + Coffee House (0.93); Bastian Garden City (0.71)
+  2/3 of these have no public rating, so a rating-sorted list could never show them
+
+Summary: mean tau = 0.014; top-3 changes (rated subset) per profile avg = 1.6/3; avg unrated places in personalised top-3 (all 28) = 2.0/3
+Between-profile agreement (all 28 places): mean pairwise tau = 0.048 (min -0.259, max 0.391)
+Distinct #1 places across the 5 profiles: 4/5
+
+=== (b) Leave-one-out on Vrinda's 4 labels (n=4: tiny, illustrative only) ===
+  hold out Midori Matcha Bar (her: loved; 8/8 features known): sim-to-liked=0.729 sim-to-disliked=0.000 -> predicts loved CORRECT
+  hold out Turtle Matcha (her: loved; 8/8 features known): sim-to-liked=0.771 sim-to-disliked=0.500 -> predicts loved CORRECT
+  hold out Third Wave Coffee (matcha) (her: hated; 1/8 features known): sim-to-liked=0.000 sim-to-disliked=no overlap -> predicts not loved CORRECT
+  hold out Day Month Year (ube matcha) (her: disliked; 1/8 features known): sim-to-liked=0.500 sim-to-disliked=no overlap -> predicts tie WRONG
+Result: 3/4 correct (1 tie(s) counted wrong). Only Midori and Turtle have rich feature vectors; Third Wave has 1 coded feature and Day Month Year has 1.

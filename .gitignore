@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+# Withheld: third-party quotes and private notes (see docs/DATA.md)
+ratings.csv

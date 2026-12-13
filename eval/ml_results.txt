@@ -1,0 +1,71 @@
+=== DATA ===
+ratings.csv: 129 ratings, 78 users (incl. u000 = owner), 17 places
+catalogue-place ratings (usable by feature models): 115 from 73 users; users with >=2: 22, >=3: 14, >=4: 5
+evidence types: {"sentiment":93,"score":10,"rank":5,"recommendation":21}
+rating histogram 1..5: 9 16 12 48 44
+
+=== LEAVE-ONE-RATING-OUT (every catalogue rating held out in turn; all models refit each time) ===
+Hyperparameters fixed in advance: {"lamW":4,"lamB":2,"lamPool":1,"shrinkSim":3,"mfK":2,"mfLam":1.5,"mfIters":60}
+
+--- ALL evidence types: 115 held-out ratings, 73 users ---
+baseline: place mean                         RMSE 1.218 [1.095, 1.350]  MAE 0.986  dRMSE vs mean    -
+user mean (ignores place)                    RMSE 1.454 [1.223, 1.682]  MAE 1.140  dRMSE vs mean +0.236 [0.038, 0.426]
+pooled feature ridge (no personal weights)   RMSE 1.193 [1.058, 1.329]  MAE 0.963  dRMSE vs mean -0.024 [-0.067, 0.019]
+per-user hierarchical ridge                  RMSE 1.218 [1.084, 1.358]  MAE 0.985  dRMSE vs mean +0.000 [-0.050, 0.051]
+item-item neighbourhood CF                   RMSE 1.216 [1.086, 1.343]  MAE 0.995  dRMSE vs mean -0.001 [-0.020, 0.017]
+matrix factorisation k=2                     RMSE 1.305 [1.162, 1.452]  MAE 1.077  dRMSE vs mean +0.087 [-0.000, 0.180]
+Ranking within user (users with >=3 held-out ratings: 13 with defined Spearman; ties/no-variation users dropped)
+baseline: place mean                                     mean Spearman 0.339 +/- 0.420 (n=13)  pairwise acc 0.694 (49 pairs)
+pooled feature ridge (no personal weights)               mean Spearman 0.539 +/- 0.312 (n=13)  pairwise acc 0.776 (49 pairs)
+per-user hierarchical ridge                              mean Spearman 0.135 +/- 0.360 (n=13)  pairwise acc 0.571 (49 pairs)
+item-item neighbourhood CF                               mean Spearman 0.249 +/- 0.405 (n=13)  pairwise acc 0.633 (49 pairs)
+matrix factorisation k=2                                 mean Spearman -0.124 +/- 0.345 (n=13)  pairwise acc 0.449 (49 pairs)
+quiz-style profile from own liked places (rank only)     mean Spearman 0.106 +/- 0.410 (n=13)  pairwise acc 0.602 (49 pairs)
+
+--- sentiment/score/rank only (recommendation-only mentions removed): 98 held-out ratings, 69 users ---
+baseline: place mean                         RMSE 1.336 [1.212, 1.466]  MAE 1.136  dRMSE vs mean    -
+user mean (ignores place)                    RMSE 1.602 [1.347, 1.837]  MAE 1.316  dRMSE vs mean +0.265 [0.037, 0.483]
+pooled feature ridge (no personal weights)   RMSE 1.293 [1.150, 1.423]  MAE 1.077  dRMSE vs mean -0.043 [-0.101, 0.009]
+per-user hierarchical ridge                  RMSE 1.319 [1.173, 1.452]  MAE 1.108  dRMSE vs mean -0.018 [-0.077, 0.037]
+item-item neighbourhood CF                   RMSE 1.330 [1.202, 1.457]  MAE 1.129  dRMSE vs mean -0.007 [-0.025, 0.014]
+matrix factorisation k=2                     RMSE 1.399 [1.253, 1.543]  MAE 1.203  dRMSE vs mean +0.063 [-0.029, 0.154]
+Ranking within user (users with >=3 held-out ratings: 8 with defined Spearman; ties/no-variation users dropped)
+baseline: place mean                                     mean Spearman 0.242 +/- 0.564 (n=8)  pairwise acc 0.676 (34 pairs)
+pooled feature ridge (no personal weights)               mean Spearman 0.488 +/- 0.442 (n=8)  pairwise acc 0.765 (34 pairs)
+per-user hierarchical ridge                              mean Spearman 0.146 +/- 0.479 (n=8)  pairwise acc 0.588 (34 pairs)
+item-item neighbourhood CF                               mean Spearman 0.108 +/- 0.520 (n=8)  pairwise acc 0.618 (34 pairs)
+matrix factorisation k=2                                 mean Spearman -0.108 +/- 0.470 (n=8)  pairwise acc 0.500 (34 pairs)
+quiz-style profile from own liked places (rank only)     mean Spearman 0.371 +/- 0.482 (n=8)  pairwise acc 0.706 (34 pairs)
+
+=== SENSITIVITY: lamW (personal-weight shrinkage) -- all evidence; NOT tuned on, shown for transparency ===
+lamW=0.5  per-user ridge RMSE 1.231  (place-mean 1.218)
+lamW=1    per-user ridge RMSE 1.221  (place-mean 1.218)
+lamW=4    per-user ridge RMSE 1.218  (place-mean 1.218)
+lamW=16   per-user ridge RMSE 1.220  (place-mean 1.218)
+lamW=64   per-user ridge RMSE 1.221  (place-mean 1.218)
+
+=== LEAVE-ONE-USER-OUT (cold start: user fully unseen) ===
+n=115 ratings: place mean RMSE 1.218 MAE 0.986; pooled-feature ridge RMSE 1.192 MAE 0.961
+
+=== AVERAGE HIDES THE PERSON: per-user learned weights vs pooled (users with >=3 catalogue ratings) ===
+dims: quality, sweetness, price, dessert, fruit, classic, indiranagar, cozy
+pooled w0: 0.49 -0.65 -0.22 -0.14 0.45 0.25 0.13 0.10
+u001 n=3 |w-w0|=0.39 largest shift: dessert -0.26 (user -0.40 vs pooled -0.14)
+u002 n=5 |w-w0|=0.30 largest shift: sweetness -0.24 (user -0.89 vs pooled -0.65)
+u004 n=4 |w-w0|=0.11 largest shift: cozy -0.07 (user 0.03 vs pooled 0.10)
+u005 n=4 |w-w0|=0.39 largest shift: indiranagar +0.24 (user 0.36 vs pooled 0.13)
+u006 n=3 |w-w0|=0.32 largest shift: classic +0.23 (user 0.48 vs pooled 0.25)
+u007 n=3 |w-w0|=0.37 largest shift: dessert +0.21 (user 0.08 vs pooled -0.14)
+u008 n=4 |w-w0|=0.23 largest shift: cozy -0.15 (user -0.05 vs pooled 0.10)
+u009 n=4 |w-w0|=0.32 largest shift: dessert +0.22 (user 0.09 vs pooled -0.14)
+u010 n=3 |w-w0|=0.27 largest shift: dessert -0.15 (user -0.28 vs pooled -0.14)
+u011 n=3 |w-w0|=0.28 largest shift: dessert -0.17 (user -0.31 vs pooled -0.14)
+u013 n=3 |w-w0|=0.44 largest shift: indiranagar +0.28 (user 0.40 vs pooled 0.13)
+u016 n=3 |w-w0|=0.28 largest shift: dessert -0.17 (user -0.31 vs pooled -0.14)
+u021 n=3 |w-w0|=0.12 largest shift: fruit +0.09 (user 0.54 vs pooled 0.45)
+u028 n=3 |w-w0|=0.06 largest shift: quality -0.04 (user 0.44 vs pooled 0.49)
+mean |w-w0| = 0.278 over 14 users (lamW=4; strongly shrunk, so these shifts are a lower bound)
+same users at lamW=0.5: mean |w-w0| = 0.887 (with 3-5 ratings and 8 weights this is largely noise; divergence is shown, not validated: personal weights did not improve held-out error)
+u000 (owner, 2 catalogue ratings) weights: quality 0.59, sweetness -0.55, price -0.22, dessert 0.01, fruit 0.41, classic 0.19, indiranagar 0.24, cozy 0.15
+
+wrote app/prior.json
