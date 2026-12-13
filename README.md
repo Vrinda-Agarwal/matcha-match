@@ -1,3 +1,5 @@
+![Matcha Match: rank Bangalore matcha by your taste](docs/banner.jpg)
+
 # Matcha Match
 
 **Rank Bangalore's matcha places by your own taste, not one average rating.**
